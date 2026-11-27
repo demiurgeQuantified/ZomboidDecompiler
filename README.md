@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> This repository has been moved to Codeberg.
+> You can find the Codeberg repository here: https://codeberg.org/albion/zomboid-decompiler
+> This page will remain for the time being to redirect people to the new page.
+
 # Zomboid Decompiler
 Simplified decompilation tool for Project Zomboid powered by [Vineflower](https://github.com/Vineflower/vineflower).
 ## Usage
